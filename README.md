@@ -2,7 +2,7 @@
 Static HTML/CSS/JS. No build, API key, database or npm dependencies. Personal non-commercial use only under Open-Meteo free hosted API and Vercel Hobby terms.
 
 ## Local test
-Run `python -m http.server 8000` in this folder and open http://localhost:8000. GPS requires HTTPS or localhost and browser permission.
+Open the HTML file.
 
 ## Vercel
 Upload these files to a GitHub repository. In Vercel, choose Add New > Project, import repository, choose Other framework preset, leave build command blank and output directory at default (project root), deploy. The site must have index.html at its root.
